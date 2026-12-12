@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test-Website</title>
+
+    <meta name="author" content="Daniel Ferger">
+    <meta name="description" content="Here I'm testing new stuff">
+
+    <style>
+        * {
+            border: 1px solid green;
+
+            margin: 0;
+            padding: 0;
+
+        }
+
+        body {
+            background-color: black;
+            color: white;
+        }
+
+        img {
+            max-width: 100dvw;
+            max-height: 100dvh
+        }
+
+        .img-hover-test {
+            opacity: 0;
+            visibility: hidden;
+
+            --ani-time: 500ms;
+            transition: opacity var(--ani-time) ease, visibility var(--ani-time) ease;
+
+            z-index: 100;
+        }
+
+        .hover-test:hover~.img-hover-test,
+        .img-hover-test:hover {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* .img-hover-test[style*="opacity: 0;"] {
+            visibility: hidden;
+        } */
+
+
+        .img-hover-test-move {
+            /* transform: scaleY(0); */
+            transform: translateY(calc(-100% - 10px));
+            /* transform: scaleY(0); */
+
+            transition: transform 500ms ease;
+
+            position: fixed;
+
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+        }
+
+        .hover-test-move:hover~.img-hover-test-move,
+        .hover-test-move--link:hover~.img-hover-test-move,
+        .img-hover-test-move:hover {
+            transform: translateY(0);
+            /* transform: scaleY(1); */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <p class="hover-test">Hover me!</p>
+
+    <img class="img-hover-test" src="https://www.htlwrn.ac.at/wp-content/uploads/2020/11/logo-htlwrn-144dpi.png"
+        alt="test image"> -->
+
+    <p class="hover-test-move">Hover me too!</p>
+
+    <img class="img-hover-test-move" src="https://www.htlwrn.ac.at/wp-content/uploads/2020/11/logo-htlwrn-144dpi.png"
+        alt="test image move">
+
+</body>
+
+</html>

@@ -1,0 +1,113 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    /* border: 1px solid green; */
+
+    /* max-width: 100%; */
+}
+
+/* Global Vars */
+:root {
+    --color-main: silver;
+    --color-second: #667E4B;
+
+    --color-bg: #151714;
+
+    --min-for-desktop-view: 300px;
+
+    --font-scaling: max(100dvh, 100dvw) / 5
+}
+
+/* Tags */
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+
+    min-height: 100dvh;
+
+    color: white;
+    background-color: var(--color-bg);
+}
+
+header {
+    color: var(--color-second);
+    background-color: var(--color-main);
+
+    min-height: 10dvh;
+    max-width: 100dvw;
+
+    /* display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; */
+
+    display: grid;
+    /* Makes 1 or 2 columns that fit
+        2 sth that each have 1fr and share the space
+        or because of the minmax if the two sth don't fit
+        (they are each at least --min-for-desktop wide)
+        the auto-fit will create only one column */
+    grid-template-columns: repeat(auto-fit, minmax(var(--min-for-desktop-view), 1fr));
+
+    text-align: center;
+
+    padding: min(10px, 2%) 0;
+}
+
+/* Classes */
+.header__right,
+.header__left{
+    display: flex;
+    align-items: center;
+
+    min-width: 49.9%;
+    /* min-width: 50%; */
+}
+
+.header__right {
+    justify-content: center;
+    justify-content: space-around;
+    /* justify-self: center; */
+
+    /* margin-bottom: 2%; */
+
+
+    & a {
+        font-size: min(45px, 3vmax);
+        line-height: 1;
+        text-box: trim-both cap alphabetic;
+        /* line-height: 3vmax; */
+
+    }
+}
+
+.header__left {
+    margin-left: 1%;
+    & img {
+        max-width: 20%;
+    }
+
+    & a {
+        font-size: min(60px, 5vmax);
+        line-height: 1;
+        text-box: trim-both cap alphabetic;
+    }
+}
+
+.header__left--mobile {
+    display: none;
+}
+
+/* @media screen and (max-width: 500px) { } */
