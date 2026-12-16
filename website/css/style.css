@@ -16,12 +16,12 @@
 
     --color-bg: #151714;
 
-    --min-for-desktop-view: 300px;
+    --min-for-desktop-view: 800px;
+    --min-hero-img-width: 500px;
 
     --font-scaling: max(100dvh, 100dvw) / 5
 }
 
-/* Tags */
 img {
     max-width: 100%;
 }
@@ -40,7 +40,11 @@ body {
 
     color: white;
     background-color: var(--color-bg);
+
+    accent-color: var(--color-second);
 }
+
+/* Header */
 
 header {
     color: var(--color-second);
@@ -59,21 +63,34 @@ header {
         or because of the minmax if the two sth don't fit
         (they are each at least --min-for-desktop wide)
         the auto-fit will create only one column */
-    grid-template-columns: repeat(auto-fit, minmax(var(--min-for-desktop-view), 1fr));
+    grid-template-columns: 1fr 1fr;
 
     text-align: center;
 
     padding: min(10px, 2%) 0;
+
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-/* Classes */
+@media screen and (max-width: 750px) {
+    header {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+    }
+
+    .header__right {
+        flex-wrap: 1;
+
+        margin-top: 1vmax;
+    }
+}
+
 .header__right,
 .header__left{
     display: flex;
     align-items: center;
 
-    min-width: 49.9%;
-    /* min-width: 50%; */
+    max-width: 100%;
 }
 
 .header__right {
@@ -82,6 +99,8 @@ header {
     /* justify-self: center; */
 
     /* margin-bottom: 2%; */
+
+    flex-wrap: wrap;
 
 
     & a {
@@ -96,7 +115,7 @@ header {
 .header__left {
     margin-left: 1%;
     & img {
-        max-width: 20%;
+        max-width: 15%;
     }
 
     & a {
@@ -111,3 +130,57 @@ header {
 }
 
 /* @media screen and (max-width: 500px) { } */
+
+
+/*MAIN*/
+
+main {
+    margin-top: 0.5vmax;
+    font-family: sans-serif;
+
+    margin: 1vmax;
+}
+
+
+.hero {
+    display: grid;
+    grid-template-rows: 1fr auto;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-auto-flow: column;
+
+    gap: 0.5vmax;
+
+    & img {
+        height:fit-content;
+        object-fit:cover;
+
+        height: 100%;
+        width: 100%;
+    }
+
+    & .hero__seperator {
+        display: none;
+    }
+
+    & article {
+        text-align: justify;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .hero {
+        grid-template-rows: repeat(3, 1fr auto);
+        grid-template-columns: 1fr;
+
+        & article {
+            margin-bottom: 2vmax;
+            
+        }
+
+        & .hero__seperator {
+            display: block;
+            height: 0.5vmax;
+            border: 0.5vmax solid var(--color-main);
+        }
+    }
+}
