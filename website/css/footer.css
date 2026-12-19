@@ -1,0 +1,13 @@
+footer {
+    display: flex;
+    justify-content: space-between;
+
+    min-height: 3dvh;
+
+    gap: 1vmax;
+
+    padding: 0 1vmax;
+
+    background-color: var(--color-main);
+    color: var(--color-second);
+}
