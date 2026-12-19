@@ -104,7 +104,7 @@ header {
 
 
     & a {
-        font-size: min(45px, 3vmax);
+        font-size: clamp(10px, 3vmax, 40px);
         line-height: 1;
         text-box: trim-both cap alphabetic;
         /* line-height: 3vmax; */
@@ -119,7 +119,7 @@ header {
     }
 
     & a {
-        font-size: min(60px, 5vmax);
+        font-size: clamp(10px, 5vmax, 55px);
         line-height: 1;
         text-box: trim-both cap alphabetic;
     }
@@ -139,6 +139,12 @@ main {
     font-family: sans-serif;
 
     margin: 1vmax;
+
+    a {
+        color: var(--color-second);
+        filter: brightness(130%);
+        text-decoration: underline;
+    }
 }
 
 
@@ -162,8 +168,31 @@ main {
         display: none;
     }
 
-    & article {
+    & article p {
         text-align: justify;
+    }
+}
+
+
+.attraktion {
+    /* for both classes */
+    & [class^="attraktion__img"] {
+        width: 50%;
+    }
+
+    & .attraktion__img--left{
+        float: left;
+        margin-right: 0.5vmax;
+    }
+
+    & .attraktion__img--right{
+        float: right;
+        margin-left: 0.5vmax;
+    }
+
+    & p {
+        font-size: clamp(18px, 1.4vmax, 400px);
+        margin: 0.7vmax 0;
     }
 }
 
@@ -174,13 +203,31 @@ main {
 
         & article {
             margin-bottom: 2vmax;
-            
         }
 
-        & .hero__seperator {
-            display: block;
-            height: 0.5vmax;
-            border: 0.5vmax solid var(--color-main);
+    }
+
+    .attraktion {
+        & [class^="attraktion__img"] {
+            float: none;
+            width: 100%;
+            margin-right: 0;
+            margin-left: 0;
         }
     }
+}
+
+
+footer {
+    display: flex;
+    justify-content: space-between;
+
+    min-height: 3dvh;
+
+    gap: 1vmax;
+
+    padding: 0 1vmax;
+
+    background-color: var(--color-main);
+    color: var(--color-second);
 }
