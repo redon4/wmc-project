@@ -10,6 +10,10 @@ header {
     justify-content: space-between; */
 
     display: grid;
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
     /* Makes 1 or 2 columns that fit
         2 sth that each have 1fr and share the space
         or because of the minmax if the two sth don't fit
