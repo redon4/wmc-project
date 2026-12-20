@@ -38,25 +38,27 @@ main {
 }
 
 
-.attraktion {
-    display: flow-root;
+[class ^= "attraktion"] {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5vmax;
 
-    /* for both classes */
-    & [class^="attraktion__img"] {
+    margin-top: 1vmax;
+
+    &.attraktion--img-right {
+        flex-direction: row-reverse;
+    }
+
+    & img {
         width: 50%;
+        object-fit: scale-down;
+        align-self: start;
+        /* so that it doesnt get smaller because of the text */
+        flex-shrink: 0;
     }
 
-    & .attraktion__img--left{
-        float: left;
-        margin-right: 0.5vmax;
-    }
 
-    & .attraktion__img--right{
-        float: right;
-        margin-left: 0.5vmax;
-    }
-
-    & p {
+    & article p {
         font-size: clamp(18px, 1.4vmax, 30px);
         margin: 0.7vmax 0;
     }
@@ -73,12 +75,15 @@ main {
 
     }
 
-    .attraktion {
-        & [class^="attraktion__img"] {
-            float: none;
+    [class ^= "attraktion"] {
+        flex-direction: column;
+
+        &.attraktion--img-right {
+            flex-direction: column;
+        }
+
+        & img {
             width: 100%;
-            margin-right: 0;
-            margin-left: 0;
         }
     }
 }
