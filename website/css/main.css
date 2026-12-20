@@ -1,8 +1,8 @@
 main {
-    margin-top: 0.5vmax;
+    margin-top: 0.5lvmax;
     font-family: sans-serif;
 
-    margin: 1vmax;
+    margin: 1lvmax;
 
     a {
         color: var(--color-second);
@@ -18,7 +18,7 @@ main {
     grid-template-columns: 1fr 1fr 1fr ;
     grid-auto-flow: column;
 
-    gap: 0.5vmax;
+    gap: 0.5lvmax;
 
     & img {
         height:fit-content;
@@ -41,9 +41,9 @@ main {
 [class ^= "attraktion"] {
     display: flex;
     flex-direction: row;
-    gap: 0.5vmax;
+    gap: 0.5lvmax;
 
-    margin-top: 1vmax;
+    margin-top: 1lvmax;
 
     &.attraktion--img-right {
         flex-direction: row-reverse;
@@ -59,8 +59,8 @@ main {
 
 
     & article p {
-        font-size: clamp(18px, 1.4vmax, 30px);
-        margin: 0.7vmax 0;
+        font-size: clamp(18px, 1.4lvmax, 30px);
+        margin: 0.7lvmax 0;
     }
 }
 
@@ -70,7 +70,7 @@ main {
         grid-template-columns: 1fr;
 
         & article {
-            margin-bottom: 2vmax;
+            margin-bottom: 2lvmax;
         }
 
     }

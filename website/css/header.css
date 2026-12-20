@@ -37,7 +37,7 @@ header {
     .header__right {
         flex-wrap: wrap;
 
-        margin-top: 1vmax;
+        margin-top: 1lvmax;
     }
 }
 
@@ -60,10 +60,10 @@ header {
 
 
     & a {
-        font-size: clamp(10px, 3vmax, 40px);
+        font-size: clamp(10px, 3lvmax, 40px);
         line-height: 1;
         text-box: trim-both cap alphabetic;
-        /* line-height: 3vmax; */
+        /* line-height: 3lvmax; */
 
     }
 }
@@ -75,7 +75,7 @@ header {
     }
 
     & a {
-        font-size: clamp(10px, 5vmax, 55px);
+        font-size: clamp(10px, 5lvmax, 55px);
         line-height: 1;
         text-box: trim-both cap alphabetic;
     }
