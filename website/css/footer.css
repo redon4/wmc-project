@@ -2,7 +2,7 @@ footer {
     display: flex;
     justify-content: space-between;
 
-    min-height: 3dvh;
+    min-height: 3vh;
 
     gap: 1vmax;
 

@@ -2,7 +2,7 @@ header {
     color: var(--color-second);
     background-color: var(--color-main);
 
-    min-height: 10dvh;
+    min-height: 10vh;
     max-width: 100dvw;
 
     /* display: flex;
@@ -79,10 +79,6 @@ header {
         line-height: 1;
         text-box: trim-both cap alphabetic;
     }
-}
-
-.header__left--mobile {
-    display: none;
 }
 
 /* @media screen and (max-width: 500px) { } */

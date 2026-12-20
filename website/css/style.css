@@ -23,8 +23,6 @@
 
     --min-for-desktop-view: 800px;
     --min-hero-img-width: 500px;
-
-    --font-scaling: max(100dvh, 100dvw) / 5
 }
 
 /* Global formatting */
