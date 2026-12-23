@@ -30,6 +30,13 @@ img {
     max-width: 100%;
 }
 
+/* selection coloring */
+::-moz-selection,  /* For Firefox */
+::selection {
+  background: var(--color-second);
+  color: white;
+}
+
 a {
     text-decoration: none;
     color: inherit;
