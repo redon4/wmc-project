@@ -16,6 +16,12 @@
     /* max-width: 100%; */
 }
 
+/* Restore normal list indentation after the global reset */
+ol,
+ul {
+    padding-inline-start: 40px;
+}
+
 /* Global Vars */
 :root {
     --color-main: silver;

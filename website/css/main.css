@@ -23,6 +23,7 @@ main {
     & img {
         height:fit-content;
         object-fit:cover;
+        border-radius: 0.5rem;
 
         height: 100%;
         width: 100%;
@@ -38,20 +39,56 @@ main {
 }
 
 
-[class ^= "attraktion"] {
+.anreise {
+    align-items: center;
+    gap: 1lvmax;
+    margin-top: 1lvmax;
+
+    & img {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        border-radius: 0.5rem;
+    }
+
+    & article {
+        display: flex;
+        flex-direction: column;
+        gap: 0.8rem;
+        font-size: clamp(1rem, 1.4lvmax, 1.5rem);
+    }
+
+    & h2 {
+        line-height: 1.2;
+    }
+
+    & p,
+    & .anreise__steps {
+        line-height: 1.6;
+    }
+
+    /* so that it doesnt get used on the last one */
+    & .anreise__steps li + li {
+        margin-top: 0.5rem;
+    }
+}
+
+
+[class ^= "layout"] {
     display: flex;
     flex-direction: row;
     gap: 0.5lvmax;
 
     margin-top: 1lvmax;
 
-    &.attraktion--img-right {
+    &.layout--img-right {
         flex-direction: row-reverse;
     }
 
     & img {
         width: 50%;
         object-fit: scale-down;
+        border-radius: 0.5rem;
         align-self: start;
         /* so that it doesnt get smaller because of the text */
         flex-shrink: 0;
@@ -75,10 +112,10 @@ main {
 
     }
 
-    [class ^= "attraktion"] {
+    [class ^= "layout"] {
         flex-direction: column;
 
-        &.attraktion--img-right {
+        &.layout--img-right {
             flex-direction: column;
         }
 

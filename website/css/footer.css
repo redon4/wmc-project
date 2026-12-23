@@ -6,7 +6,7 @@ footer {
 
     gap: 1lvmax;
 
-    padding: 0 1vmax;
+    padding: 0.2lvmax 1lvmax;
 
     background-color: var(--color-main);
     color: var(--color-second);
