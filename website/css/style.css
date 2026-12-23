@@ -55,4 +55,6 @@ body {
     background-color: var(--color-bg);
 
     accent-color: var(--color-second);
+
+    font-family: sans-serif;
 }
