@@ -147,7 +147,7 @@ main {
 }
 
 
-@media screen and (max-width: 900px) {
+@media screen and (max-width: 1000px) {
     .hero {
         grid-template-rows: repeat(3, 1fr auto);
         grid-template-columns: 1fr;
@@ -159,11 +159,8 @@ main {
     }
 
     [class ^= "layout"] {
-        flex-direction: column;
-
-        &.layout--img-right {
-            flex-direction: column;
-        }
+        /* important to overwrite the layout--img-right class' weight */
+        flex-direction: column !important;
 
         & img {
             width: 100%;

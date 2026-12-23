@@ -3,7 +3,7 @@ header {
     background-color: var(--color-main);
 
     min-height: 10vh;
-    max-width: 100dvw;
+    max-width: 100%;
 
     /* display: flex;
     flex-wrap: wrap;
@@ -20,7 +20,7 @@ header {
         or because of the minmax if the two sth don't fit
         (they are each at least --min-for-desktop wide)
         the auto-fit will create only one column */
-    grid-template-columns: 1fr 1.3fr;
+    grid-template-columns: 1fr 1.4fr;
 
     text-align: center;
 
@@ -29,18 +29,6 @@ header {
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-@media screen and (max-width: 750px) {
-    header {
-        grid-template-columns: 1fr;
-        grid-template-rows: auto auto;
-    }
-
-    .header__right {
-        flex-wrap: wrap;
-
-        margin-top: 1lvmax;
-    }
-}
 
 .header__right,
 .header__left{
@@ -48,6 +36,7 @@ header {
     align-items: center;
 
     max-width: 100%;
+    min-width: 0;
 }
 
 .header__right {
@@ -55,9 +44,8 @@ header {
     justify-content: space-around;
     /* justify-self: center; */
 
-    /* margin-bottom: 2%; */
-
-    flex-wrap: wrap;
+    /* flex-wrap: wrap; */
+    row-gap: 1lvmax;
 
 
     & a {
@@ -82,4 +70,24 @@ header {
     }
 }
 
-/* @media screen and (max-width: 500px) { } */
+@media screen and (max-width: 850px) {
+    header {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto auto;
+    }
+
+}
+
+@media screen and (max-width: 850px) {
+    .header__right {
+        margin-top: 1lvmax;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(200px, 1fr));
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .header__right {
+        grid-template-columns: repeat(1, minmax(200px, 1fr));
+    }
+}
