@@ -1,8 +1,10 @@
 /* import the other css files */
 @import "header.css";
-@import "main.css";
-@import "footer.css";
 
+@import "main.css";
+@import "kontakt.css";
+
+@import "footer.css";
 /* CSS Reset */
 * {
     margin: 0;
