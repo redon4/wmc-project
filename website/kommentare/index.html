@@ -2,9 +2,9 @@
 <html lang="de">
 
 <head>
-    <meta name="description" content="Kontakt zu Bali Erlebnisse">
+    <meta name="description" content="Kommentare zu Bali Erlebnisse">
     <meta name="author" content="Daniel Ferger">
-    <meta name="keywords" content="Bali, Kontakt, Impressum">
+    <meta name="keywords" content="Bali, Kommentare, Impressum">
 
     <link rel="shortcut icon" href="../images/favicon.svg" type="image/x-icon">
 
@@ -25,33 +25,47 @@
             <a href="../attraktionen/">Attraktionen</a>
             <a href="../anreise">Anreise</a>
             <a href="../preise">Preise</a>
-            <a href="../kontakt">Kontakt</a>
+            <a href="../kommentare">Kommentare</a>
         </nav>
     </header>
     <main>
-        <h1>Kontakt</h1>
+        <h1>Kommentare</h1><br>
 
-        <form class="kontakt">
-            <div class="kontakt__field">
+        <h2>Schreibe einen Kommentar</h2><br>
+
+        <form class="kommentare">
+            <div class="kommentare__field">
                 <label for="email">Email: </label>
                 <input type="email" id="email" name="email">
             </div>
 
-            <div class="kontakt__field">
-                <label for="title">Titel: </label>
-                <input type="text" id="title" name="title">
+            <div class="kommentare__field">
+                <label for="betreff">Betreff: </label>
+                <input type="text" id="betreff" name="betreff">
             </div>
 
-            <div class="kontakt__field">
+            <div class="kommentare__field">
                 <label for="message">Nachricht: </label>
                 <textarea id="message" name="message" class="message" rows="6"></textarea>
             </div>
 
             <button type="submit">Submit</button>
         </form>
+
+        <section class="kommentare__examples">
+            <h2>Andere Kommentare</h2>
+            <article class="kommentar">
+                <h3>Schönes Erlebnis!</h3>
+                <p><strong>Max Mustermann:</strong> Die Anreise war einfach und das Team hat sich sehr gekümmert.</p>
+            </article>
+            <article class="kommentar">
+                <h3>Tolles Angebot</h3>
+                <p><strong>Anna Lustig:</strong> Die Reisterrassen und der Tempel waren absolut sehenswert.</p>
+            </article>
+        </section>
     </main>
     <footer>
-        <p>&copy; 2026 Daniel Ferger</p>
+        <p>&copy; 2026 Daniel Ferger</p> <a href="../impressum/">Impressum</a>
     </footer>
 </body>
 

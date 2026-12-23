@@ -130,6 +130,23 @@ main {
 }
 
 
+.impressum {
+    max-width: 60rem;
+    margin-top: 1lvmax;
+
+    & article {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        font-size: clamp(1rem, 1.4lvmax, 1.5rem);
+    }
+
+    & p {
+        line-height: 1.6;
+    }
+}
+
+
 @media screen and (max-width: 900px) {
     .hero {
         grid-template-rows: repeat(3, 1fr auto);

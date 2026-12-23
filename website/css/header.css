@@ -14,12 +14,13 @@ header {
     top: 0;
     left: 0;
     right: 0;
+    z-index: 1;
     /* Makes 1 or 2 columns that fit
         2 sth that each have 1fr and share the space
         or because of the minmax if the two sth don't fit
         (they are each at least --min-for-desktop wide)
         the auto-fit will create only one column */
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1.3fr;
 
     text-align: center;
 
@@ -71,7 +72,7 @@ header {
 .header__left {
     margin-left: 1%;
     & img {
-        max-width: 15%;
+        max-width: 18%;
     }
 
     & a {
