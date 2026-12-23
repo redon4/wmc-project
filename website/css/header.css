@@ -40,7 +40,6 @@ header {
 }
 
 .header__right {
-    justify-content: center;
     justify-content: space-around;
     /* justify-self: center; */
 
